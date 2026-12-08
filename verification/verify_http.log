@@ -1,0 +1,31 @@
+Учебные аккаунты: admin@example.com, bio@example.com, lab@example.com; пароль demo-password
+UC-02: GET /studies -> 401
+UC-02: POST /users/signin -> 200
+UC-01: POST /users/signup -> 201
+UC-01: POST /users/signup -> 409
+UC-03: PUT /users/4/role -> 200
+UC-03: GET /users -> 200
+UC-02: POST /users/signout -> 200
+UC-02: POST /users/signin -> 200
+UC-02: GET /users -> 403
+UC-04: POST /studies -> 201
+UC-05: GET /studies?query=SAMPLE-REPORT -> 200
+UC-05: GET /studies/1 -> 200
+UC-05: GET /studies?query=NONEXISTENT -> 200
+UC-06: PUT /studies/1 -> 200
+UC-07: DELETE /studies/1 -> 403
+UC-08: POST /studies/1/run -> 200
+UC-08: POST /studies/1/run -> 409
+UC-09: GET /studies/1/status -> 200
+UC-12: GET /jobs -> 200
+UC-13: GET /dashboard/summary -> 200
+UC-02: POST /users/signout -> 200
+UC-02: POST /users/signin -> 200
+UC-11: POST /studies/1/demo-complete -> 200
+UC-10: GET /studies/1/qc -> 200
+UC-10: GET /studies/1/warnings -> 200
+UC-12: GET /jobs -> 200
+UC-13: GET /dashboard/summary -> 200
+UC-07: DELETE /studies/1 -> 200
+UC-07: GET /studies/1 -> 404
+PASS: 29 HTTP requests; all 13 use cases; SQLite before/after; Jinja HTML; /docs HTML and OpenAPI. Interactive Swagger and browser UI not tested by this script.

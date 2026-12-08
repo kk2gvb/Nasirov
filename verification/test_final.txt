@@ -1,0 +1,42 @@
+2026-12-01 10:57:08 | INFO    | neoqc | Логирование NeoQC настроено: уровень=DEBUG
+test_workflow (test_api.NeoQCTest.test_workflow) ... 2026-12-01 10:57:08 | INFO    | neoqc | NeoQC: SQLite готова
+2026-12-01 10:57:08 | INFO    | neoqc | GET /studies -> 401
+2026-12-01 10:57:09 | INFO    | neoqc | GET / -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET / -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signin -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signup -> 201
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signup -> 201
+2026-12-01 10:57:09 | INFO    | neoqc | PUT /users/{user_id}/role -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signup -> 409
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signout -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signin -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /users -> 403
+2026-12-01 10:57:09 | INFO    | neoqc | POST /studies -> 201
+2026-12-01 10:57:09 | INFO    | neoqc | GET /studies -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | PUT /studies/{study_id} -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /studies/{study_id}/run -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /studies/{study_id}/run -> 409
+2026-12-01 10:57:09 | INFO    | neoqc | DELETE /studies/{study_id} -> 409
+2026-12-01 10:57:09 | INFO    | neoqc | GET /studies/{study_id}/status -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /studies/{study_id}/demo-complete -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /dashboard/summary -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /jobs -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /ui/studies -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /ui/studies/{study_id} -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /ui/studies -> 422
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signout -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signin -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | DELETE /studies/{study_id} -> 403
+2026-12-01 10:57:09 | INFO    | neoqc | NeoQC: SQLite готова
+2026-12-01 10:57:09 | INFO    | neoqc | POST /users/signin -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /studies/{study_id}/qc -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | DELETE /studies/{study_id} -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /studies/{study_id} -> 404
+2026-12-01 10:57:09 | INFO    | neoqc | GET /dashboard/results -> 200
+2026-12-01 10:57:09 | INFO    | neoqc | GET /jobs -> 200
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.903s
+
+OK

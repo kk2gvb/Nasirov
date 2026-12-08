@@ -1,0 +1,344 @@
+{
+  "version": "lab3",
+  "illustrative": true,
+  "observations": [
+    {
+      "version": "lab3",
+      "participant_id": "M01",
+      "task_id": "T1",
+      "seconds": "12.8",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M02",
+      "task_id": "T1",
+      "seconds": "14.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M03",
+      "task_id": "T1",
+      "seconds": "13.4",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M04",
+      "task_id": "T1",
+      "seconds": "15.2",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M05",
+      "task_id": "T1",
+      "seconds": "12.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M06",
+      "task_id": "T1",
+      "seconds": "14.6",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M07",
+      "task_id": "T1",
+      "seconds": "13.0",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M08",
+      "task_id": "T1",
+      "seconds": "15.7",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M09",
+      "task_id": "T1",
+      "seconds": "12.5",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M10",
+      "task_id": "T1",
+      "seconds": "14.0",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M01",
+      "task_id": "T2",
+      "seconds": "12.2",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M02",
+      "task_id": "T2",
+      "seconds": "11.4",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M03",
+      "task_id": "T2",
+      "seconds": "13.8",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M04",
+      "task_id": "T2",
+      "seconds": "10.6",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M05",
+      "task_id": "T2",
+      "seconds": "12.9",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M06",
+      "task_id": "T2",
+      "seconds": "11.7",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M07",
+      "task_id": "T2",
+      "seconds": "14.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M08",
+      "task_id": "T2",
+      "seconds": "12.4",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M09",
+      "task_id": "T2",
+      "seconds": "10.9",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M10",
+      "task_id": "T2",
+      "seconds": "13.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M01",
+      "task_id": "T3",
+      "seconds": "5.2",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M02",
+      "task_id": "T3",
+      "seconds": "6.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M03",
+      "task_id": "T3",
+      "seconds": "7.3",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M04",
+      "task_id": "T3",
+      "seconds": "4.8",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M05",
+      "task_id": "T3",
+      "seconds": "5.9",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M06",
+      "task_id": "T3",
+      "seconds": "6.7",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M07",
+      "task_id": "T3",
+      "seconds": "4.4",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M08",
+      "task_id": "T3",
+      "seconds": "7.0",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M09",
+      "task_id": "T3",
+      "seconds": "5.5",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M10",
+      "task_id": "T3",
+      "seconds": "6.3",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M01",
+      "task_id": "T4",
+      "seconds": "3.2",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M02",
+      "task_id": "T4",
+      "seconds": "3.8",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M03",
+      "task_id": "T4",
+      "seconds": "2.7",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M04",
+      "task_id": "T4",
+      "seconds": "4.1",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M05",
+      "task_id": "T4",
+      "seconds": "3.5",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M06",
+      "task_id": "T4",
+      "seconds": "2.9",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M07",
+      "task_id": "T4",
+      "seconds": "3.3",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M08",
+      "task_id": "T4",
+      "seconds": "4.0",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M09",
+      "task_id": "T4",
+      "seconds": "3.0",
+      "source": "synthetic"
+    },
+    {
+      "version": "lab3",
+      "participant_id": "M10",
+      "task_id": "T4",
+      "seconds": "3.6",
+      "source": "synthetic"
+    }
+  ],
+  "statistics": [
+    {
+      "task": "T1",
+      "n": 10,
+      "goms": 12.72,
+      "mean": 13.74,
+      "sd": 1.1871534582072079,
+      "variance": 1.4093333333333329,
+      "t": 2.7170229687430663,
+      "critical": 2.262157162798205,
+      "p": 0.023723149277304893,
+      "low": 12.890761575224516,
+      "high": 14.589238424775484,
+      "decision": "Модельный пример: H0 отвергается"
+    },
+    {
+      "task": "T2",
+      "n": 10,
+      "goms": 11.1,
+      "mean": 12.31,
+      "sd": 1.1798775831039046,
+      "variance": 1.3921111111111113,
+      "t": 3.24301098995181,
+      "critical": 2.262157162798205,
+      "p": 0.01010981175169263,
+      "low": 11.465966422726645,
+      "high": 13.154033577273356,
+      "decision": "Модельный пример: H0 отвергается"
+    },
+    {
+      "task": "T3",
+      "n": 10,
+      "goms": 2.5,
+      "mean": 5.92,
+      "sd": 0.9496198069637014,
+      "variance": 0.9017777777777776,
+      "t": 11.388757393714782,
+      "critical": 2.262157162798205,
+      "p": 1.2004277477232983e-06,
+      "low": 5.2406829130419865,
+      "high": 6.599317086958013,
+      "decision": "Модельный пример: H0 отвергается"
+    },
+    {
+      "task": "T4",
+      "n": 10,
+      "goms": 2.5,
+      "mean": 3.41,
+      "sd": 0.47246399039738696,
+      "variance": 0.22322222222222216,
+      "t": 6.0907767136556386,
+      "critical": 2.262157162798205,
+      "p": 0.00018126273512634813,
+      "low": 3.0720196216467714,
+      "high": 3.747980378353229,
+      "decision": "Модельный пример: H0 отвергается"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}NeoQC{% endblock %}</title>
+    <style>
+        :root { color-scheme: light; font-family: Arial, sans-serif; }
+        body { margin: 0; background: #f4f7fb; color: #1d2939; }
+        header { background: #123a63; color: white; padding: 18px 28px; }
+        header h1 { margin: 0; font-size: 24px; }
+        header p { margin: 5px 0 0; opacity: .85; }
+        main { max-width: 1150px; margin: 28px auto; padding: 0 20px; }
+        .card { background: white; border: 1px solid #d7e0ea; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        label { display: block; font-size: 13px; margin-bottom: 5px; }
+        input { width: 100%; box-sizing: border-box; padding: 9px; border: 1px solid #b9c5d2; border-radius: 6px; }
+        button { background: #1466b8; color: white; border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e7edf3; }
+        th { font-size: 13px; color: #526174; }
+        a { color: #1466b8; text-decoration: none; }
+        .badge { padding: 4px 8px; border-radius: 999px; background: #e8f1fb; font-size: 12px; }
+        .muted { color: #667085; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>NeoQC</h1>
+    <p>Контроль качества NGS-данных</p>
+    <p><a style="color:white" href="/">← Главная панель</a></p>
+</header>
+<main>
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>

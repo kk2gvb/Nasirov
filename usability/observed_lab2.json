@@ -1,0 +1,88 @@
+{
+  "version": "lab2",
+  "illustrative": false,
+  "observations": [
+    {
+      "participant_id": "P01",
+      "task_id": "T1",
+      "seconds": 11.949,
+      "source": "observed"
+    },
+    {
+      "participant_id": "P01",
+      "task_id": "T2",
+      "seconds": 12.338,
+      "source": "observed"
+    },
+    {
+      "participant_id": "P01",
+      "task_id": "T3",
+      "seconds": 9.351,
+      "source": "observed"
+    },
+    {
+      "participant_id": "P01",
+      "task_id": "T4",
+      "seconds": 3.337,
+      "source": "observed"
+    }
+  ],
+  "statistics": [
+    {
+      "task": "T1",
+      "n": 1,
+      "goms": 9.36,
+      "mean": 11.949,
+      "sd": null,
+      "variance": null,
+      "t": null,
+      "critical": null,
+      "p": null,
+      "low": null,
+      "high": null,
+      "decision": "Недостаточно данных"
+    },
+    {
+      "task": "T2",
+      "n": 1,
+      "goms": 11.1,
+      "mean": 12.338,
+      "sd": null,
+      "variance": null,
+      "t": null,
+      "critical": null,
+      "p": null,
+      "low": null,
+      "high": null,
+      "decision": "Недостаточно данных"
+    },
+    {
+      "task": "T3",
+      "n": 1,
+      "goms": 6.2,
+      "mean": 9.351,
+      "sd": null,
+      "variance": null,
+      "t": null,
+      "critical": null,
+      "p": null,
+      "low": null,
+      "high": null,
+      "decision": "Недостаточно данных"
+    },
+    {
+      "task": "T4",
+      "n": 1,
+      "goms": 5.0,
+      "mean": 3.337,
+      "sd": null,
+      "variance": null,
+      "t": null,
+      "critical": null,
+      "p": null,
+      "low": null,
+      "high": null,
+      "decision": "Недостаточно данных"
+    }
+  ]
+}

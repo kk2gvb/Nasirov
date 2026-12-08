@@ -1,0 +1,73 @@
+
+{% extends "home.html" %}
+{% block title %}Исследования NeoQC{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>Новое исследование</h2>
+    <form method="post" action="/ui/studies">
+        <div class="grid">
+            <div>
+                <label for="sample_id">Sample ID</label>
+                <input id="sample_id" name="sample_id" placeholder="SAMPLE-001" required>
+            </div>
+            <div>
+                <label for="patient_id">Patient ID</label>
+                <input id="patient_id" name="patient_id" placeholder="PATIENT-001" required>
+            </div>
+            <div>
+                <label for="material">Материал</label>
+                <input id="material" name="material" value="RNA" required>
+            </div>
+            <div>
+                <label for="platform">Платформа</label>
+                <input id="platform" name="platform" value="Illumina" required>
+            </div>
+        </div>
+        <p><button type="submit">Создать исследование</button></p>
+    </form>
+</section>
+
+{% if selected_study %}
+<section class="card">
+    <h2>Исследование {{ selected_study.sample_id }}</h2>
+    <p><strong>ID:</strong> {{ selected_study.id }}</p>
+    <p><strong>Patient ID:</strong> {{ selected_study.patient_id }}</p>
+    <p><strong>Материал:</strong> {{ selected_study.material }}</p>
+    <p><strong>Платформа:</strong> {{ selected_study.platform }}</p>
+    <p><strong>Статус:</strong> <span class="badge">{{ selected_study.status }}</span></p>
+    {% if selected_study.id in qc_results %}
+        {% set result = qc_results[selected_study.id] %}
+        <p><strong>QC:</strong> <span class="badge">{{ result.status }}</span></p>
+    {% endif %}
+    <p><a href="/ui/studies">← Вернуться к списку</a></p>
+</section>
+{% else %}
+<section class="card">
+    <h2>Исследования</h2>
+    <p class="muted">Количество исследований: {{ studies | length }}</p>
+    {% if studies %}
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th><th>Sample ID</th><th>Patient ID</th><th>Материал</th><th>Платформа</th><th>Статус</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for study in studies %}
+        <tr>
+            <td>{{ study.id }}</td>
+            <td><a href="/ui/studies/{{ study.id }}">{{ study.sample_id }}</a></td>
+            <td>{{ study.patient_id }}</td>
+            <td>{{ study.material }}</td>
+            <td>{{ study.platform }}</td>
+            <td><span class="badge">{{ study.status }}</span></td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>Исследований пока нет. Создайте первое исследование NeoQC.</p>
+    {% endif %}
+</section>
+{% endif %}
+{% endblock %}

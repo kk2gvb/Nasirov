@@ -1,0 +1,24 @@
+test_attempts (test_usability.UsabilityTests.test_attempts) ... ok
+test_p01_historical (test_usability.UsabilityTests.test_p01_historical) ... ok
+test_route (test_usability.UsabilityTests.test_route) ... ok
+test_student (test_usability.UsabilityTests.test_student) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.714s
+
+OK
+node --check: OK
+
+Full API test blocked in preparation environment:
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/data/lab3_work/NeoQC_Nasirov_Final/tests/test_api.py", line 13, in <module>
+    from sqlmodel import Session
+ModuleNotFoundError: No module named 'sqlmodel'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

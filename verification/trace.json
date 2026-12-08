@@ -1,0 +1,2675 @@
+[
+  {
+    "uc": "UC-02",
+    "method": "GET",
+    "path": "/studies",
+    "status": 401,
+    "request": null,
+    "response": {
+      "detail": "Войдите в NeoQC"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "POST",
+    "path": "/users/signin",
+    "status": 200,
+    "request": {
+      "email": "admin@example.com",
+      "password": "***"
+    },
+    "response": {
+      "message": "Денис, вход в NeoQC выполнен успешно.",
+      "user_id": 1,
+      "role": "admin"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-01",
+    "method": "POST",
+    "path": "/users/signup",
+    "status": 201,
+    "request": {
+      "email": "report@example.com",
+      "password": "***",
+      "role": "laboratory_technician"
+    },
+    "response": {
+      "email": "report@example.com",
+      "role": "laboratory_technician",
+      "id": 4
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-01",
+    "method": "POST",
+    "path": "/users/signup",
+    "status": 409,
+    "request": {
+      "email": "report@example.com",
+      "password": "***",
+      "role": "laboratory_technician"
+    },
+    "response": {
+      "detail": "Пользователь с таким email уже существует."
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-03",
+    "method": "PUT",
+    "path": "/users/4/role",
+    "status": 200,
+    "request": {
+      "role": "bioinformatician"
+    },
+    "response": {
+      "email": "report@example.com",
+      "role": "bioinformatician",
+      "id": 4
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "laboratory_technician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-03",
+    "method": "GET",
+    "path": "/users",
+    "status": 200,
+    "request": null,
+    "response": [
+      {
+        "email": "admin@example.com",
+        "role": "admin",
+        "id": 1
+      },
+      {
+        "email": "bio@example.com",
+        "role": "bioinformatician",
+        "id": 2
+      },
+      {
+        "email": "lab@example.com",
+        "role": "laboratory_technician",
+        "id": 3
+      },
+      {
+        "email": "report@example.com",
+        "role": "bioinformatician",
+        "id": 4
+      }
+    ],
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "POST",
+    "path": "/users/signout",
+    "status": 200,
+    "request": null,
+    "response": {
+      "message": "Выход выполнен"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "POST",
+    "path": "/users/signin",
+    "status": 200,
+    "request": {
+      "email": "lab@example.com",
+      "password": "***"
+    },
+    "response": {
+      "message": "Денис, вход в NeoQC выполнен успешно.",
+      "user_id": 3,
+      "role": "laboratory_technician"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "GET",
+    "path": "/users",
+    "status": 403,
+    "request": null,
+    "response": {
+      "detail": "Требуется роль администратора"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-04",
+    "method": "POST",
+    "path": "/studies",
+    "status": 201,
+    "request": {
+      "sample_id": "SAMPLE-REPORT",
+      "patient_id": "PATIENT-001",
+      "material": "RNA",
+      "platform": "Illumina NovaSeq"
+    },
+    "response": {
+      "sample_id": "SAMPLE-REPORT",
+      "patient_id": "PATIENT-001",
+      "material": "RNA",
+      "platform": "Illumina NovaSeq",
+      "id": 1,
+      "status": "created",
+      "created_at": "2026-12-01T10:58:12.411406Z"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-05",
+    "method": "GET",
+    "path": "/studies?query=SAMPLE-REPORT",
+    "status": 200,
+    "request": null,
+    "response": [
+      {
+        "sample_id": "SAMPLE-REPORT",
+        "patient_id": "PATIENT-001",
+        "material": "RNA",
+        "platform": "Illumina NovaSeq",
+        "id": 1,
+        "status": "created",
+        "created_at": "2026-12-01T10:58:12.411406Z"
+      }
+    ],
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-05",
+    "method": "GET",
+    "path": "/studies/1",
+    "status": 200,
+    "request": null,
+    "response": {
+      "sample_id": "SAMPLE-REPORT",
+      "patient_id": "PATIENT-001",
+      "material": "RNA",
+      "platform": "Illumina NovaSeq",
+      "id": 1,
+      "status": "created",
+      "created_at": "2026-12-01T10:58:12.411406Z"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-05",
+    "method": "GET",
+    "path": "/studies?query=NONEXISTENT",
+    "status": 200,
+    "request": null,
+    "response": [],
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-06",
+    "method": "PUT",
+    "path": "/studies/1",
+    "status": 200,
+    "request": {
+      "platform": "Illumina NextSeq"
+    },
+    "response": {
+      "sample_id": "SAMPLE-REPORT",
+      "patient_id": "PATIENT-001",
+      "material": "RNA",
+      "platform": "Illumina NextSeq",
+      "id": 1,
+      "status": "created",
+      "created_at": "2026-12-01T10:58:12.411406Z"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NovaSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-07",
+    "method": "DELETE",
+    "path": "/studies/1",
+    "status": 403,
+    "request": null,
+    "response": {
+      "detail": "Лаборант не может удалять исследование"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-08",
+    "method": "POST",
+    "path": "/studies/1/run",
+    "status": 200,
+    "request": null,
+    "response": {
+      "message": "Денис, QC-анализ исследования SAMPLE-REPORT запущен.",
+      "study_id": 1,
+      "job_id": 1,
+      "status": "running"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "created"
+        }
+      ],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-08",
+    "method": "POST",
+    "path": "/studies/1/run",
+    "status": 409,
+    "request": null,
+    "response": {
+      "detail": "QC уже запущен"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-09",
+    "method": "GET",
+    "path": "/studies/1/status",
+    "status": 200,
+    "request": null,
+    "response": {
+      "study_id": 1,
+      "sample_id": "SAMPLE-REPORT",
+      "study_status": "running",
+      "qc_status": "RUN"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-12",
+    "method": "GET",
+    "path": "/jobs",
+    "status": 200,
+    "request": null,
+    "response": {
+      "jobs": [
+        {
+          "state": "running",
+          "study_id": 1,
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT"
+        }
+      ],
+      "summary": {
+        "running": 1,
+        "queued": 0,
+        "completed": 0,
+        "error": 0
+      }
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-13",
+    "method": "GET",
+    "path": "/dashboard/summary",
+    "status": 200,
+    "request": null,
+    "response": {
+      "studies_total": 1,
+      "running": 1,
+      "pass": 0,
+      "warn": 0,
+      "fail": 0
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "POST",
+    "path": "/users/signout",
+    "status": 200,
+    "request": null,
+    "response": {
+      "message": "Выход выполнен"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-02",
+    "method": "POST",
+    "path": "/users/signin",
+    "status": 200,
+    "request": {
+      "email": "bio@example.com",
+      "password": "***"
+    },
+    "response": {
+      "message": "Денис, вход в NeoQC выполнен успешно.",
+      "user_id": 2,
+      "role": "bioinformatician"
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-11",
+    "method": "POST",
+    "path": "/studies/1/demo-complete",
+    "status": 200,
+    "request": null,
+    "response": {
+      "sample_id": "SAMPLE-REPORT",
+      "mean_quality": 35.7,
+      "study_id": 1,
+      "adapters_percent": 3.4,
+      "status": "PASS",
+      "id": 1,
+      "gc_percent": 48.2,
+      "warnings": []
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "running"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "RUN",
+          "mean_quality": null,
+          "gc_percent": null,
+          "adapters_percent": null,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "running"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-10",
+    "method": "GET",
+    "path": "/studies/1/qc",
+    "status": 200,
+    "request": null,
+    "response": {
+      "sample_id": "SAMPLE-REPORT",
+      "mean_quality": 35.7,
+      "study_id": 1,
+      "adapters_percent": 3.4,
+      "status": "PASS",
+      "id": 1,
+      "gc_percent": 48.2,
+      "warnings": []
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-10",
+    "method": "GET",
+    "path": "/studies/1/warnings",
+    "status": 200,
+    "request": null,
+    "response": {
+      "study_id": 1,
+      "warnings": []
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-12",
+    "method": "GET",
+    "path": "/jobs",
+    "status": 200,
+    "request": null,
+    "response": {
+      "jobs": [
+        {
+          "state": "completed",
+          "study_id": 1,
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT"
+        }
+      ],
+      "summary": {
+        "running": 0,
+        "queued": 0,
+        "completed": 1,
+        "error": 0
+      }
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-13",
+    "method": "GET",
+    "path": "/dashboard/summary",
+    "status": 200,
+    "request": null,
+    "response": {
+      "studies_total": 1,
+      "running": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "uc": "UC-07",
+    "method": "DELETE",
+    "path": "/studies/1",
+    "status": 200,
+    "request": null,
+    "response": {
+      "message": "Денис, исследование SAMPLE-REPORT удалено из SQLite."
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [
+        {
+          "id": 1,
+          "sample_id": "SAMPLE-REPORT",
+          "patient_id": "PATIENT-001",
+          "material": "RNA",
+          "platform": "Illumina NextSeq",
+          "status": "completed"
+        }
+      ],
+      "qc_results": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "status": "PASS",
+          "mean_quality": 35.7,
+          "gc_percent": 48.2,
+          "adapters_percent": 3.4,
+          "warnings": "[]"
+        }
+      ],
+      "jobs": [
+        {
+          "id": 1,
+          "study_id": 1,
+          "state": "completed"
+        }
+      ]
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  },
+  {
+    "uc": "UC-07",
+    "method": "GET",
+    "path": "/studies/1",
+    "status": 404,
+    "request": null,
+    "response": {
+      "detail": "Исследование NeoQC с ID 1 не найдено."
+    },
+    "before": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    },
+    "after": {
+      "users": [
+        {
+          "id": 1,
+          "email": "admin@example.com",
+          "role": "admin"
+        },
+        {
+          "id": 2,
+          "email": "bio@example.com",
+          "role": "bioinformatician"
+        },
+        {
+          "id": 3,
+          "email": "lab@example.com",
+          "role": "laboratory_technician"
+        },
+        {
+          "id": 4,
+          "email": "report@example.com",
+          "role": "bioinformatician"
+        }
+      ],
+      "studies": [],
+      "qc_results": [],
+      "jobs": []
+    }
+  }
+]

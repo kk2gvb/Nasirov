@@ -1,0 +1,82 @@
+2026-12-01 10:58:11 | INFO    | neoqc | Логирование NeoQC настроено: уровень=DEBUG
+INFO:     Started server process [1293]
+INFO:     Waiting for application startup.
+2026-12-01 10:58:11 | INFO    | neoqc | NeoQC: SQLite готова
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:54235 (Press CTRL+C to quit)
+2026-12-01 10:58:12 | INFO    | neoqc | GET static -> 200
+INFO:     127.0.0.1:41932 - "GET /openapi.json HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET static -> 200
+INFO:     127.0.0.1:41936 - "GET /openapi.json HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET static -> 200
+INFO:     127.0.0.1:41936 - "GET /docs HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET / -> 200
+INFO:     127.0.0.1:41936 - "GET / HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies -> 401
+INFO:     127.0.0.1:41936 - "GET /studies HTTP/1.1" 401 Unauthorized
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signin -> 200
+INFO:     127.0.0.1:41936 - "POST /users/signin HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signup -> 201
+INFO:     127.0.0.1:41936 - "POST /users/signup HTTP/1.1" 201 Created
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signup -> 409
+INFO:     127.0.0.1:41936 - "POST /users/signup HTTP/1.1" 409 Conflict
+2026-12-01 10:58:12 | INFO    | neoqc | PUT /users/{user_id}/role -> 200
+INFO:     127.0.0.1:41936 - "PUT /users/4/role HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /users -> 200
+INFO:     127.0.0.1:41936 - "GET /users HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signout -> 200
+INFO:     127.0.0.1:41936 - "POST /users/signout HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signin -> 200
+INFO:     127.0.0.1:41936 - "POST /users/signin HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /users -> 403
+INFO:     127.0.0.1:41936 - "GET /users HTTP/1.1" 403 Forbidden
+2026-12-01 10:58:12 | INFO    | neoqc | POST /studies -> 201
+INFO:     127.0.0.1:41936 - "POST /studies HTTP/1.1" 201 Created
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies -> 200
+INFO:     127.0.0.1:41936 - "GET /studies?query=SAMPLE-REPORT HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies/{study_id} -> 200
+INFO:     127.0.0.1:41936 - "GET /studies/1 HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies -> 200
+INFO:     127.0.0.1:41936 - "GET /studies?query=NONEXISTENT HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | PUT /studies/{study_id} -> 200
+INFO:     127.0.0.1:41936 - "PUT /studies/1 HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | DELETE /studies/{study_id} -> 403
+INFO:     127.0.0.1:41936 - "DELETE /studies/1 HTTP/1.1" 403 Forbidden
+2026-12-01 10:58:12 | INFO    | neoqc | POST /studies/{study_id}/run -> 200
+INFO:     127.0.0.1:41936 - "POST /studies/1/run HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /studies/{study_id}/run -> 409
+INFO:     127.0.0.1:41936 - "POST /studies/1/run HTTP/1.1" 409 Conflict
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies/{study_id}/status -> 200
+INFO:     127.0.0.1:41936 - "GET /studies/1/status HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /jobs -> 200
+INFO:     127.0.0.1:41936 - "GET /jobs HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /dashboard/summary -> 200
+INFO:     127.0.0.1:41936 - "GET /dashboard/summary HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signout -> 200
+INFO:     127.0.0.1:41936 - "POST /users/signout HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /users/signin -> 200
+INFO:     127.0.0.1:41936 - "POST /users/signin HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | POST /studies/{study_id}/demo-complete -> 200
+INFO:     127.0.0.1:41936 - "POST /studies/1/demo-complete HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies/{study_id}/qc -> 200
+INFO:     127.0.0.1:41936 - "GET /studies/1/qc HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies/{study_id}/warnings -> 200
+INFO:     127.0.0.1:41936 - "GET /studies/1/warnings HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /jobs -> 200
+INFO:     127.0.0.1:41936 - "GET /jobs HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /dashboard/summary -> 200
+INFO:     127.0.0.1:41936 - "GET /dashboard/summary HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /ui/studies -> 200
+INFO:     127.0.0.1:41936 - "GET /ui/studies HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /ui/studies/{study_id} -> 200
+INFO:     127.0.0.1:41936 - "GET /ui/studies/1 HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | DELETE /studies/{study_id} -> 200
+INFO:     127.0.0.1:41936 - "DELETE /studies/1 HTTP/1.1" 200 OK
+2026-12-01 10:58:12 | INFO    | neoqc | GET /studies/{study_id} -> 404
+INFO:     127.0.0.1:41936 - "GET /studies/1 HTTP/1.1" 404 Not Found
+2026-12-01 10:58:12 | INFO    | neoqc | GET /ui/studies -> 200
+INFO:     127.0.0.1:41936 - "GET /ui/studies HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1293]
